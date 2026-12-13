@@ -41,4 +41,7 @@
 
 | Хеш коммита | Описание изменений |
 | :--- | :--- |
-| `f511227` | `test_rectangle.py unit tests were added.` |
+| `f511227` | `test_rectangle.py unit tests were added` |
+| `431279b` | `report added` |
+| `da6281f` | `main.yml` |
+| `eaa447a` | `added readme.md and other commits` |
